@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>if (!/Windows/.test(navigator.userAgent)) document.documentElement.classList.add('not-windows');</script>
 
   <style>
     .log { width: min(760px, calc(100% - 40px)); margin: 0 auto; }
@@ -111,11 +112,13 @@
         <li><a href="features.html">Features</a></li>
         <li><a href="changelog.html" class="active">Changelog</a></li>
         <li><a href="https://github.com/harshit9466/flowtrack-releases" target="_blank" rel="noopener">GitHub</a></li>
+        <li class="for-windows"><a href="https://app.flowtrack.space/login">Sign in</a></li>
       </ul>
-      <a href="https://github.com/harshit9466/flowtrack-releases/releases/latest" class="btn-primary" target="_blank" rel="noopener">
+      <a href="https://github.com/harshit9466/flowtrack-releases/releases/latest" class="btn-primary for-windows" target="_blank" rel="noopener">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg>
         Download
       </a>
+      <a href="https://app.flowtrack.space/login" class="btn-primary for-others">Sign in</a>
     </div>
   </nav>
 

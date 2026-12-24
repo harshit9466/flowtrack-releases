@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Features — FlowTrack</title>
-  <meta name="description" content="A closer look at FlowTrack: Quick Capture, dashboard, Jira integration, AI summaries, smart nudges, the system tray, and task grouping.">
+  <meta name="description" content="A closer look at FlowTrack: Quick Capture, dashboard, Jira integration, AI summaries, smart nudges, the system tray, task grouping, and the same in your browser and on your phone.">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
   <link rel="canonical" href="https://flowtrack.space/features.html">
@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>if (!/Windows/.test(navigator.userAgent)) document.documentElement.classList.add('not-windows');</script>
 
   <style>
     .hero { padding: 76px 0 36px; text-align: center; }
@@ -38,6 +39,10 @@
     .feature-row.reverse .feature-mockup { order: 1; }
     .feature-text h2 { font-size: 1.55rem; font-weight: 700; margin-bottom: 12px; letter-spacing: -0.02em; }
     .feature-text p { color: var(--text-2); font-size: 0.97rem; line-height: 1.7; }
+    .feature-text p.more { margin-top: 12px; }
+    .text-link { color: var(--accent-light); }
+    .phone-shot { display: block; width: 250px; height: auto; margin: 0 auto; border: 1px solid var(--border); border-radius: 28px; background: #000; }
+    .cta-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
     .feature-tag {
       display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase;
       letter-spacing: 0.08em; color: var(--accent-light); margin-bottom: 12px;
@@ -151,17 +156,19 @@
         <li><a href="features.html" class="active">Features</a></li>
         <li><a href="changelog.html">Changelog</a></li>
         <li><a href="https://github.com/harshit9466/flowtrack-releases" target="_blank" rel="noopener">GitHub</a></li>
+        <li class="for-windows"><a href="https://app.flowtrack.space/login">Sign in</a></li>
       </ul>
-      <a href="https://github.com/harshit9466/flowtrack-releases/releases/latest" class="btn-primary" target="_blank" rel="noopener">
+      <a href="https://github.com/harshit9466/flowtrack-releases/releases/latest" class="btn-primary for-windows" target="_blank" rel="noopener">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg>
         Download
       </a>
+      <a href="https://app.flowtrack.space/login" class="btn-primary for-others">Sign in</a>
     </div>
   </nav>
 
   <section class="hero container">
     <h1>What FlowTrack <span class="gradient-text">actually does</span></h1>
-    <p>A closer look at each piece — capture, the dashboard, Jira sync, AI summaries, nudges, the tray, and task grouping.</p>
+    <p>A closer look at each piece — capture, the dashboard, Jira sync, AI summaries, nudges, the tray, task grouping, and the same in your browser.</p>
   </section>
 
   <section class="feature-section container">
@@ -322,13 +329,31 @@
     </div>
   </section>
 
+  <section class="feature-section container" id="browser">
+    <div class="feature-row reverse">
+      <div class="feature-text">
+        <span class="feature-tag">Everywhere else</span>
+        <h2>In your browser and on your phone</h2>
+        <p>Open <a href="https://app.flowtrack.space" class="text-link">app.flowtrack.space</a> and sign in: the same timers, tasks, Jira tickets and reports, on any computer, tablet or phone. On a phone the running timer stays at the bottom of every page with Stop beside it, and after Stop you can still say when the work really ended.</p>
+        <p class="more">Put it on your home screen and it opens like any other app. The tray, the hotkey from any program, meeting detection and reminders are the Windows app's.</p>
+      </div>
+      <div class="feature-mockup">
+        <img class="phone-shot" src="phone.webp" width="780" height="1688" loading="lazy" alt="FlowTrack on a phone: the day's sessions, and the running timer at the bottom with its Stop button">
+      </div>
+    </div>
+  </section>
+
   <section class="cta-section container">
     <h2>That's the <span class="gradient-text">whole app</span></h2>
-    <p>Download it and set it up in about a minute.</p>
-    <a href="https://github.com/harshit9466/flowtrack-releases/releases/latest" class="btn-primary btn-lg" target="_blank" rel="noopener">
+    <p>Set it up in about a minute.</p>
+    <div class="cta-buttons">
+      <a href="https://github.com/harshit9466/flowtrack-releases/releases/latest" class="btn-primary btn-lg for-windows" target="_blank" rel="noopener">
       <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5z"/><path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3z"/></svg>
       Download for Windows
     </a>
+      <a href="https://app.flowtrack.space" class="btn-secondary btn-lg for-windows"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"></path></svg> Open in your browser</a>
+      <a href="https://app.flowtrack.space" class="btn-primary btn-lg for-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"></path></svg> Open in your browser</a>
+    </div>
   </section>
 
   <footer class="footer">

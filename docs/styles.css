@@ -186,6 +186,14 @@ code, kbd { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, m
 .btn-primary:hover,
 .btn-secondary:hover { transform: translateY(-2px); }
 
+/* What is for a computer with Windows and what is for everything else: set in each page's head. */
+html:not(.not-windows) .for-others { display: none; }
+html.not-windows .for-windows { display: none; }
+
+@media (max-width: 560px) {
+  .nav-inner .btn-primary { width: auto; margin-left: auto; padding: 10px 16px; }
+}
+
 .btn-lg {
   padding: 15px 28px;
   font-size: 15px;
